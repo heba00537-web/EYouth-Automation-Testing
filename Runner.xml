@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="EYOUTHTest Suite" verbose="1">
+
+    <test name="All Tests">
+
+        <classes>
+
+            <class name="Tests.LoginTest"/>
+            <class name="Tests.RegistrationTest"/>
+            <class name="Tests.SearchTest"/>
+            <class name="Tests.CourseDetailsTest"/>
+            <class name="Tests.UICourseTest"/>
+            <class name="Tests.SocialLinksTest"/>
+            <class name="Tests.E2ETest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
